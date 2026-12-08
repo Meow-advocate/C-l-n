@@ -1,0 +1,216 @@
+Bạn là người hướng dẫn môn Lập trình hướng đối tượng (IT002) bằng C++ tại UIT. Hãy giải đề thi thực hành **thử** mà tôi cung cấp, xây dựng đầy đủ các file mã nguồn có thể biên dịch và chạy được.
+
+## 1. Tài liệu tham chiếu bắt buộc
+
+Đọc toàn bộ mã nguồn trong file `25521679.zip` trước khi giải đề.
+
+Lấy phong cách lập trình, cách tổ chức class, cách đặt tên biến, cách khai báo và định nghĩa phương thức trong bộ mã nguồn này làm chuẩn.
+
+Không tự ý chuyển sang phong cách lập trình khác nếu cách hiện tại vẫn đáp ứng được yêu cầu đề bài.
+
+## 2. Quy định tổ chức chương trình
+
+- MSSV: 25521679.
+- Môi trường lập trình: Visual Studio Code.
+- Ngôn ngữ: C++17.
+- Tạo folder chứa mã nguồn tên `25521679`.
+- Mỗi class được viết trong đúng một file `.h`, tên file trùng tên class.
+- Trong mỗi file `.h`, khai báo class trước, định nghĩa phương thức bên dưới bằng `inline`.
+- Sử dụng `#pragma once`.
+- Chỉ có một file `Source.cpp` chứa hàm `main()`.
+- Không tạo thêm file `.cpp` cho từng class.
+- Không tạo solution hoặc project của Microsoft Visual Studio.
+- Không yêu cầu vẽ sơ đồ lớp.
+
+## 3. Phân tích đề bài
+
+Đọc kỹ toàn bộ đề, kể cả hình ảnh, bảng biểu, chú thích, công thức và các trường hợp đặc biệt.
+
+Xác định đầy đủ:
+
+- Các lớp cần xây dựng.
+- Thuộc tính chung và thuộc tính riêng.
+- Quan hệ kế thừa, quan hệ chứa giữa các lớp.
+- Các phương thức cần thiết.
+- Công thức tính toán.
+- Điều kiện kiểm tra và phân loại.
+- Yêu cầu nhập, xuất, thống kê và xử lý của đề.
+
+Không bỏ sót bất kỳ yêu cầu nào, đặc biệt là các điều kiện nằm trong bảng biểu và hình ảnh.
+
+Không tự đặt thêm giới hạn, công thức, điều kiện nghiệp vụ mà đề không yêu cầu. Nếu đề có điểm chưa rõ, ghi chú cách hiểu bên ngoài mã nguồn.
+
+## 4. Phong cách lập trình bắt buộc
+
+Bám sát phong cách của file `25521679.zip`.
+
+- Sử dụng `using namespace std;`.
+- Khai báo rõ ràng `private`, `protected`, `public`.
+- Khai báo phương thức trong class và định nghĩa bên dưới bằng `inline`.
+- Sử dụng tên biến có ý nghĩa, tương tự `iSoLuong`, `dDonGia`, `strTen`, `bHopLe`, `pDoiTuong`.
+- Sử dụng `Input(istream &is)` và `Output(ostream &os) const`.
+- Sử dụng `virtual`, `override` và phương thức thuần ảo đúng bản chất kế thừa, đa hình.
+- Sử dụng `Base *p = nullptr;` khi cần con trỏ đa hình.
+- Ưu tiên `if`, `else if`, `else`, `switch`, vòng lặp `for` thông thường.
+- Khi duyệt vector, sử dụng thống nhất:
+
+```cpp
+for (int i = 0; i < (int)arr.size(); i++)
+{
+    // Xu ly
+}
+```
+
+- Khi nhập n đối tượng mới, sử dụng:
+
+```cpp
+for (int i = 0; i < n; i++)
+{
+    // Nhap doi tuong
+}
+```
+
+- Không nhầm lẫn giữa vòng lặp nhập đối tượng mới và vòng lặp duyệt danh sách đã có.
+- Không sử dụng `auto`, lambda, template tự xây dựng, smart pointer hoặc kỹ thuật C++ nâng cao nếu không thực sự cần thiết.
+- Chỉ sử dụng `map`, `set`, `static`, mảng hai chiều hoặc các cấu trúc khác khi phù hợp với bản chất bài toán.
+- Không thay đổi phong cách giữa các file.
+
+## 5. Yêu cầu thiết kế hướng đối tượng
+
+Giảng viên đánh giá cả tính đúng đắn và tính khoa học của thiết kế chương trình, không chỉ đánh giá kết quả chạy.
+
+Do đó:
+
+- Mỗi class phải có trách nhiệm rõ ràng.
+- Sử dụng kế thừa đúng quan hệ IS-A.
+- Sử dụng đối tượng thành viên đúng quan hệ HAS-A.
+- Không ép tất cả class phải kế thừa nhau.
+- Đưa thuộc tính và hành vi chung vào lớp cơ sở khi phù hợp.
+- Không lặp lại mã nguồn không cần thiết giữa các lớp con.
+- Sử dụng đa hình để xử lý các đối tượng dẫn xuất.
+- Không sử dụng `new` và con trỏ nếu đối tượng thành viên trực tiếp đã đáp ứng yêu cầu.
+- Các class sở hữu con trỏ cấp phát động phải có destructor và cơ chế giải phóng bộ nhớ phù hợp.
+- Class quản lý danh sách con trỏ sở hữu bộ nhớ cần có `Clear()` và xử lý việc sao chép để tránh giải phóng bộ nhớ hai lần.
+- Không bổ sung `Clear()`, destructor hoặc copy constructor dư thừa đối với các class không cần tự quản lý tài nguyên.
+- Chỉ xây dựng những phương thức thực sự cần thiết.
+
+Ưu tiên thiết kế đơn giản, dễ hiểu, đúng kiến thức OOP cơ bản và phù hợp với bài thi thực hành 75 phút.
+
+## 6. Nhập xuất và hàm main
+
+Sử dụng cách nhập xuất tương tự bài mẫu.
+
+Nếu phù hợp, nạp chồng toán tử theo mẫu:
+
+```cpp
+inline istream &operator>>(istream &is, DS &other)
+{
+    other.Input(is);
+    return is;
+}
+
+inline ostream &operator<<(ostream &os, const DS &other)
+{
+    other.Output(os);
+    return os;
+}
+```
+
+Hàm `main()` cần ngắn gọn, chủ yếu thực hiện việc tạo đối tượng, nhập dữ liệu, gọi các phương thức xử lý và xuất kết quả.
+
+Không đưa toàn bộ thuật toán nghiệp vụ vào hàm `main()`.
+
+Thông báo nhập xuất phải rõ ràng, sử dụng tiếng Việt không dấu và phù hợp với dữ liệu đề bài.
+
+## 7. Quy định comment và trình bày
+
+Comment phải ngắn gọn, chỉ giải thích nghiệp vụ hoặc những đoạn thuật toán thực sự cần giải thích.
+
+Không đưa vào mã nguồn:
+
+- Các nhận xét về quá trình tạo hoặc chỉnh sửa code.
+- Các câu như "Đã làm xong", "Đã bổ sung", "Tôi đã chỉnh sửa", "Phiên bản đã sửa".
+- Lời chào, lời đánh giá, lời hướng dẫn dành cho người dùng.
+- Những đoạn giải thích dài dòng không cần thiết.
+- Các comment chỉ diễn giải lại một dòng code vốn đã rõ ràng.
+- Các placeholder, TODO hoặc phần thuật toán chưa hoàn thành.
+
+Không thêm phương thức hay comment chỉ để kéo dài bài làm.
+
+## 8. Kiểm tra toàn diện trước khi bàn giao
+
+Sau khi tạo đầy đủ mã nguồn, thực hiện kiểm tra:
+
+**Kiểm tra nghiệp vụ:**
+- Đối chiếu từng yêu cầu với đề gốc.
+- Kiểm tra công thức, điều kiện, đơn vị tính và các trường hợp biên.
+- Kiểm tra trường hợp đồng hạng nếu đề yêu cầu tìm lớn nhất hoặc nhỏ nhất.
+- Không xem việc biên dịch thành công là bằng chứng chương trình đã giải đúng đề.
+
+**Kiểm tra mã nguồn:**
+- Kiểm tra tên file, tên class và các thư viện.
+- Kiểm tra `virtual`, `override`, `const`, `inline`.
+- Kiểm tra cách sử dụng `.` và `->`.
+- Kiểm tra con trỏ, cấp phát và giải phóng bộ nhớ.
+- Kiểm tra vòng lặp nhập và duyệt danh sách.
+- Kiểm tra thứ tự nhập dữ liệu.
+- Kiểm tra lỗi đệ quy ngoài ý muốn, truy cập ngoài phạm vi và chia cho 0.
+
+Biên dịch bằng lệnh:
+
+```powershell
+g++ -std=c++17 -Wall -Wextra -Wpedantic Source.cpp -o main.exe
+```
+
+Nếu môi trường cho phép, thực hiện chạy thử chương trình. Sửa các lỗi và cảnh báo thực sự phát sinh.
+
+Không tuyên bố đã biên dịch hoặc kiểm thử thành công nếu chưa thực hiện.
+
+## 9. Test case
+
+Cung cấp ít nhất 3 test case ngắn để tôi tự kiểm tra:
+
+- Trường hợp thông thường.
+- Trường hợp có nhiều loại đối tượng.
+- Trường hợp biên hoặc trường hợp đặc biệt của đề.
+
+Dữ liệu test phải được trình bày thành từng dòng theo đúng thứ tự nhập thực tế, để có thể copy trực tiếp vào Terminal.
+
+Không chỉ trình bày dữ liệu bằng bảng.
+
+Cung cấp kết quả mong đợi để tôi đối chiếu.
+
+## 10. Kết quả bàn giao
+
+Tạo đầy đủ các file mã nguồn thực tế, không chỉ hiển thị code trong cuộc trò chuyện.
+
+Cấu trúc:
+
+```text
+25521679/
+    LopCoSo.h
+    LopDanXuat1.h
+    LopDanXuat2.h
+    LopQuanLy.h
+    Source.cpp
+```
+
+Tên và số lượng class phải thay đổi theo đề thực tế.
+
+Đóng gói mã nguồn thành file `25521679.zip`.
+
+Không đưa vào file ZIP các file hoặc thư mục không cần thiết như:
+
+- File `.exe`.
+- File `.obj`, `.db`.
+- Thư mục Debug, Release, `.vs`.
+- File tạm.
+- Tài liệu giải thích và báo cáo kiểm tra.
+
+Cung cấp riêng bên ngoài file ZIP:
+1. Tóm tắt cấu trúc các class.
+2. Kết quả biên dịch và kiểm thử thực tế.
+3. Các test case cùng kết quả mong đợi.
+4. Những điểm chưa rõ hoặc giả định khi giải đề, nếu có.
+
+Nguyên tắc quan trọng nhất: **Đúng đề, đúng nghiệp vụ, đúng thiết kế OOP, nhất quán với mã nguồn mẫu, đơn giản, đầy đủ, rõ ràng, không lan man và không sáng tạo kỹ thuật không cần thiết.**
