@@ -1,0 +1,482 @@
+{
+  "title": "Bộ 25 Câu Hỏi Trắc Nghiệm Trọng Tâm - AI Agents",
+  "source": "1. Introduction.pdf (Course: Introduction to Artificial Intelligence)",
+  "total_questions": 25,
+  "questions": [
+    {
+      "id": 1,
+      "topic": "Khái niệm & Đặc tính AI Agent",
+      "question": "Theo tài liệu, định nghĩa nào mô tả chính xác nhất về một AI Agent?",
+      "options": [
+        "A. Một thuật toán sắp xếp dữ liệu tĩnh giúp tối ưu hóa bộ nhớ của CPU",
+        "B. Một phần cứng robot vật lý chỉ hoạt động khi có sự điều khiển trực tiếp từng bước của con người",
+        "C. Một cơ sở dữ liệu lưu trữ toàn bộ tri thức của chuyên gia trong một lĩnh vực hẹp",
+        "D. Một chương trình máy tính nhận thức môi trường, ra quyết định và hành động để đạt mục tiêu cụ thể"
+      ],
+      "correct_answer": "D",
+      "explanation": "AI Agent được định nghĩa là chương trình máy tính thiết kế để cảm nhận môi trường (perceive), ra quyết định (make decisions) và hành động (take actions) nhằm đạt mục tiêu cụ thể.",
+      "option_explanations": {
+        "A": "Thuật toán sắp xếp tĩnh chỉ thực hiện chuỗi lệnh cố định trên dữ liệu đầu vào mà không có khả năng cảm nhận hay tương tác tự chủ với môi trường.",
+        "B": "AI Agent là một chương trình máy tính hoạt động tự chủ, không giới hạn ở phần cứng vật lý hay điều khiển thủ công từng bước.",
+        "C": "Đây là mô tả của kho tri thức trong hệ chuyên gia (Expert System), chưa bao hàm cơ chế cảm nhận và hành động tự chủ của một AI Agent.",
+        "D": "AI Agent được định nghĩa là chương trình máy tính thiết kế để cảm nhận môi trường (perceive), ra quyết định (make decisions) và hành động (take actions) nhằm đạt mục tiêu cụ thể."
+      }
+    },
+    {
+      "id": 2,
+      "topic": "Khái niệm & Đặc tính AI Agent",
+      "question": "Đặc điểm vận hành cốt lõi nào được nhấn mạnh khi định nghĩa về AI Agent trong bài giảng?",
+      "options": [
+        "A. Không cần cảm biến đầu vào để tương tác với môi trường",
+        "B. Chỉ hoạt động thông qua giao diện dòng lệnh",
+        "C. Hoạt động tự chủ (operates autonomously)",
+        "D. Luôn yêu cầu kết nối internet tốc độ cao để xử lý"
+      ],
+      "correct_answer": "C",
+      "explanation": "Bài giảng nhấn mạnh rõ ràng đặc tính 'An AI agent operates autonomously' — tức là tự vận hành mà không cần con người can thiệp liên tục.",
+      "option_explanations": {
+        "A": "Cảm biến (Sensors) là thành phần bắt buộc giúp Agent thu nhận nhận thức (Percepts) từ môi trường.",
+        "B": "AI Agent tương tác với môi trường qua cảm biến và bộ truyền động, không phụ thuộc vào loại giao diện người dùng.",
+        "C": "Bài giảng nhấn mạnh rõ ràng đặc tính 'An AI agent operates autonomously' — tức là tự vận hành mà không cần con người can thiệp liên tục.",
+        "D": "Khả năng kết nối mạng không phải là đặc tính bản chất để định nghĩa một AI Agent."
+      }
+    },
+    {
+      "id": 3,
+      "topic": "Phân loại & Kiến trúc tổng quát",
+      "question": "Tài liệu liệt kê bao nhiêu loại AI Agent cơ bản?",
+      "options": [
+        "A. 3 loại",
+        "B. 6 loại",
+        "C. 4 loại",
+        "D. 5 loại"
+      ],
+      "correct_answer": "D",
+      "explanation": "Tài liệu liệt kê 5 loại AI Agent: Simple Reflex Agent, Model-based Reflex Agent, Goal-based Agent, Utility-based Agent và Learning Agent.",
+      "option_explanations": {
+        "A": "Số lượng này thiếu mất hai cấp độ nâng cao hơn trong phân loại của bài giảng.",
+        "B": "Bài giảng chỉ phân chia thành 5 nhóm tác nhân cơ bản.",
+        "C": "Ngoài 4 loại phản xạ, mô hình, mục tiêu và hữu ích còn có Learning Agent.",
+        "D": "Tài liệu liệt kê 5 loại AI Agent: Simple Reflex Agent, Model-based Reflex Agent, Goal-based Agent, Utility-based Agent và Learning Agent."
+      }
+    },
+    {
+      "id": 4,
+      "topic": "Phân loại & Kiến trúc tổng quát",
+      "question": "Trong kiến trúc tổng quát của các AI Agent, hai thành phần nào giúp Agent tiếp nhận thông tin từ môi trường và tác động ngược lại môi trường?",
+      "options": [
+        "A. Critic (Bộ đánh giá) và Problem Generator (Bộ sinh vấn đề)",
+        "B. Condition-action rules và Performance Standard",
+        "C. Sensors (Cảm biến) và Actuators/Effectors (Bộ truyền động)",
+        "D. State (Trạng thái) và Goals (Mục tiêu)"
+      ],
+      "correct_answer": "C",
+      "explanation": "Agent nhận nhận thức (Percepts) từ môi trường thông qua Sensors và thực hiện hành động (Actions) lên môi trường qua Actuators/Effectors.",
+      "option_explanations": {
+        "A": "Đây là các khối xử lý nội bộ phục vụ việc học tập bên trong Learning Agent, không trực tiếp giao tiếp vật lý với môi trường.",
+        "B": "Đây là tập quy tắc ra quyết định và tiêu chuẩn đánh giá nội tại của Agent.",
+        "C": "Agent nhận nhận thức (Percepts) từ môi trường thông qua Sensors và thực hiện hành động (Actions) lên môi trường qua Actuators/Effectors.",
+        "D": "State và Goals là thông tin biểu diễn thế giới và đích đến bên trong bộ xử lý của Agent."
+      }
+    },
+    {
+      "id": 5,
+      "topic": "Simple Reflex Agent",
+      "question": "Simple Reflex Agent (Tác nhân phản xạ đơn giản) đưa ra quyết định hành động dựa trên cơ sở nào?",
+      "options": [
+        "A. Toàn bộ lịch sử nhận thức từ lúc bắt đầu hoạt động",
+        "B. Dự đoán trạng thái tương lai của thế giới sau khi thực hiện hành động",
+        "C. Hàm đo lường mức độ hữu ích (utility) của các trạng thái",
+        "D. Chỉ dựa trên nhận thức hiện tại (current percepts) và bỏ qua lịch sử nhận thức"
+      ],
+      "correct_answer": "D",
+      "explanation": "Simple Reflex Agent phản ứng tức thời dựa trên đầu vào cảm biến tại thời điểm hiện tại và hoàn toàn bỏ qua lịch sử nhận thức trước đó.",
+      "option_explanations": {
+        "A": "Simple Reflex Agent không có bộ nhớ lưu trữ lịch sử nhận thức; đặc điểm này thuộc về Model-based Reflex Agent.",
+        "B": "Khả năng dự đoán tương lai thuộc về Goal-based hoặc Utility-based Agent.",
+        "C": "Hàm đo lường mức độ hữu ích chỉ xuất hiện ở Utility-based Agent.",
+        "D": "Simple Reflex Agent phản ứng tức thời dựa trên đầu vào cảm biến tại thời điểm hiện tại và hoàn toàn bỏ qua lịch sử nhận thức trước đó."
+      }
+    },
+    {
+      "id": 6,
+      "topic": "Simple Reflex Agent",
+      "question": "Điều kiện môi trường nào là bắt buộc để Simple Reflex Agent có thể hoạt động hiệu quả?",
+      "options": [
+        "A. Môi trường quan sát được một phần (Partially observable environment)",
+        "B. Môi trường tĩnh không bao giờ thay đổi",
+        "C. Môi trường ngẫu nhiên không xác định (Stochastic environment)",
+        "D. Môi trường quan sát được toàn phần (Fully observable environment)"
+      ],
+      "correct_answer": "D",
+      "explanation": "Vì không lưu trữ trạng thái hay lịch sử quá khứ, Simple Reflex Agent chỉ hoạt động đúng khi mọi thông tin cần thiết đều quan sát được ngay tại hiện tại.",
+      "option_explanations": {
+        "A": "Trong môi trường quan sát một phần, thiếu bộ nhớ lịch sử sẽ khiến Simple Reflex Agent dễ bị lặp vô hạn hoặc ra quyết định sai.",
+        "B": "Simple Reflex Agent vẫn chạy được trong môi trường động miễn là môi trường đó quan sát được toàn phần.",
+        "C": "Tính ngẫu nhiên không phải điều kiện bắt buộc để Simple Reflex Agent vận hành.",
+        "D": "Vì không lưu trữ trạng thái hay lịch sử quá khứ, Simple Reflex Agent chỉ hoạt động đúng khi mọi thông tin cần thiết đều quan sát được ngay tại hiện tại."
+      }
+    },
+    {
+      "id": 7,
+      "topic": "Simple Reflex Agent",
+      "question": "Cơ chế ra quyết định của Simple Reflex Agent dựa trên quy tắc nào?",
+      "options": [
+        "A. Thuật toán tìm kiếm theo chiều sâu (Depth-first search)",
+        "B. Quy tắc tối đa hóa độ thỏa dụng (Utility maximization rule)",
+        "C. Quy tắc điều kiện - hành động (Condition-action rule)",
+        "D. Phản hồi từ bộ đánh giá hiệu năng (Critic feedback)"
+      ],
+      "correct_answer": "C",
+      "explanation": "Simple Reflex Agent ánh xạ trực tiếp trạng thái hiện tại sang hành động thông qua các luật dạng 'Nếu điều kiện X thì làm hành động Y' (Condition-action rules).",
+      "option_explanations": {
+        "A": "Các thuật toán tìm kiếm chuỗi hành động được dùng trong Goal-based Agent.",
+        "B": "Cơ chế tối đa hóa độ thỏa dụng thuộc về Utility-based Agent.",
+        "C": "Simple Reflex Agent ánh xạ trực tiếp trạng thái hiện tại sang hành động thông qua các luật dạng 'Nếu điều kiện X thì làm hành động Y' (Condition-action rules).",
+        "D": "Phản hồi từ Critic chỉ dùng để cập nhật kiến thức trong Learning Agent."
+      }
+    },
+    {
+      "id": 8,
+      "topic": "Simple Reflex Agent",
+      "question": "Trong ví dụ về robot phân loại thư (Mail sorting robot) thuộc nhóm Simple Reflex Agent, hành động của robot được kích hoạt như thế nào?",
+      "options": [
+        "A. Ghi nhớ số lượng thư đã phân loại trong ngày để tối ưu tuyến đường",
+        "B. Lập kế hoạch sắp xếp thứ tự giao thư theo bản đồ thành phố",
+        "C. Đọc địa chỉ hiện tại trên phong bì (ví dụ: address = Q1) và bỏ ngay vào túi Q1",
+        "D. Tự học cách nhận diện chữ viết tay mới thông qua phản hồi của nhân viên"
+      ],
+      "correct_answer": "C",
+      "explanation": "Robot chỉ quan sát lá thư hiện tại trên băng chuyền và áp dụng trực tiếp quy tắc điều kiện - hành động (địa chỉ Q1 -> bỏ vào túi Q1).",
+      "option_explanations": {
+        "A": "Robot phân loại thư trong ví dụ này không lưu lịch sử hay lập kế hoạch tuyến đường.",
+        "B": "Lập kế hoạch theo bản đồ là đặc trưng của Goal-based Agent.",
+        "C": "Robot chỉ quan sát lá thư hiện tại trên băng chuyền và áp dụng trực tiếp quy tắc điều kiện - hành động (địa chỉ Q1 -> bỏ vào túi Q1).",
+        "D": "Khả năng tự cải thiện qua phản hồi thuộc về Learning Agent."
+      }
+    },
+    {
+      "id": 9,
+      "topic": "Model-based Reflex Agent",
+      "question": "Khác với Simple Reflex Agent, Model-based Reflex Agent có khả năng hoạt động trong loại môi trường nào?",
+      "options": [
+        "A. Môi trường chỉ có thể quan sát một phần (Partially observable environment)",
+        "B. Môi trường không có bất kỳ cảm biến nào",
+        "C. Chỉ hoạt động trong môi trường quan sát toàn phần",
+        "D. Môi trường mà mọi hành động đều không làm thay đổi trạng thái"
+      ],
+      "correct_answer": "A",
+      "explanation": "Nhờ duy trì bộ nhớ nội tại và mô hình môi trường, Model-based Reflex Agent theo dõi được những phần thế giới không nằm trong tầm cảm biến hiện tại.",
+      "option_explanations": {
+        "A": "Nhờ duy trì bộ nhớ nội tại và mô hình môi trường, Model-based Reflex Agent theo dõi được những phần thế giới không nằm trong tầm cảm biến hiện tại.",
+        "B": "Agent vẫn cần cảm biến để kết hợp với trạng thái cũ nhằm cập nhật trạng thái hiện tại.",
+        "C": "Đây là giới hạn của Simple Reflex Agent, còn Model-based Reflex Agent đã khắc phục được điểm yếu này.",
+        "D": "Model-based Reflex Agent có hẳn thành phần mô tả tác động của hành động ('What my actions do')."
+      }
+    },
+    {
+      "id": 10,
+      "topic": "Model-based Reflex Agent",
+      "question": "Model-based Reflex Agent xây dựng mô hình của môi trường bằng cách sử dụng yếu tố nào?",
+      "options": [
+        "A. Hàm mục tiêu dài hạn và thuật toán tìm kiếm đường đi ngắn nhất",
+        "B. Bộ sinh vấn đề (Problem Generator) để thử nghiệm ngẫu nhiên",
+        "C. Bộ nhớ nội tại (internal memory) và lịch sử nhận thức (percept history)",
+        "D. Chỉ dựa vào cảm biến tức thời tại thời điểm hiện tại"
+      ],
+      "correct_answer": "C",
+      "explanation": "Tài liệu nêu rõ Model-based Reflex Agent sử dụng internal memory và percept history để duy trì mô hình về thế giới.",
+      "option_explanations": {
+        "A": "Đây là cơ chế tìm kiếm mục tiêu của Goal-based Agent.",
+        "B": "Problem Generator là thành phần của Learning Agent.",
+        "C": "Tài liệu nêu rõ Model-based Reflex Agent sử dụng internal memory và percept history để duy trì mô hình về thế giới.",
+        "D": "Chỉ dùng cảm biến tức thời là cách hoạt động của Simple Reflex Agent."
+      }
+    },
+    {
+      "id": 11,
+      "topic": "Model-based Reflex Agent",
+      "question": "Trong sơ đồ kiến trúc của Model-based Reflex Agent, những yếu tố thông tin nào kết hợp với cảm biến để cập nhật 'Thế giới hiện tại như thế nào' (What the world is like now)?",
+      "options": [
+        "A. Utility function (Hàm hữu ích), Learning element (Bộ phận học) và Sensors",
+        "B. Goals (Mục tiêu), Performance Standard (Tiêu chuẩn hiệu năng) và Critic (Bộ đánh giá)",
+        "C. Chỉ có Condition-action rules và Actuators",
+        "D. State (Trạng thái), How the world evolves (Thế giới tiến hóa ra sao) và What my actions do (Hành động của tôi làm gì)"
+      ],
+      "correct_answer": "D",
+      "explanation": "Ba khối kiến thức nội tại này kết hợp với tín hiệu từ Sensors giúp Agent suy luận ra trạng thái hiện tại của thế giới.",
+      "option_explanations": {
+        "A": "Model-based Reflex Agent không sử dụng hàm hữu ích hay bộ phận học.",
+        "B": "Các thành phần này thuộc về Goal-based Agent và Learning Agent.",
+        "C": "Condition-action rules nằm ở bước chọn hành động sau khi đã xác định trạng thái thế giới.",
+        "D": "Ba khối kiến thức nội tại này kết hợp với tín hiệu từ Sensors giúp Agent suy luận ra trạng thái hiện tại của thế giới."
+      }
+    },
+    {
+      "id": 12,
+      "topic": "Model-based Reflex Agent",
+      "question": "Trong ví dụ về Robot hút bụi (Vacuum cleaner robot) minh họa cho Model-based Reflex Agent, 'Model' của robot bao gồm thông tin gì?",
+      "options": [
+        "A. Bảng điểm đánh giá hiệu suất làm việc từ người dùng",
+        "B. Luật giao thông đường bộ và tín hiệu đèn đỏ",
+        "C. Danh sách địa chỉ bưu điện cần giao hàng",
+        "D. Bản đồ căn phòng và các khu vực đã được làm sạch"
+      ],
+      "correct_answer": "D",
+      "explanation": "Theo slide ví dụ, mô hình nội tại giúp robot nhớ bản đồ phòng và vùng nào đã hút bụi rồi để không làm lặp lại hoặc bỏ sót.",
+      "option_explanations": {
+        "A": "Bảng điểm đánh giá thuộc cơ chế của Learning Agent.",
+        "B": "Đây là thông tin môi trường của ví dụ xe tự hành.",
+        "C": "Đây là dữ liệu của ví dụ robot phân loại thư.",
+        "D": "Theo slide ví dụ, mô hình nội tại giúp robot nhớ bản đồ phòng và vùng nào đã hút bụi rồi để không làm lặp lại hoặc bỏ sót."
+      }
+    },
+    {
+      "id": 13,
+      "topic": "Goal-based Agent",
+      "question": "Tại sao kiến thức về trạng thái hiện tại của thế giới đôi khi chưa đủ để Agent ra quyết định, dẫn đến sự ra đời của Goal-based Agent?",
+      "options": [
+        "A. Vì Agent không thể nhận biết được tác động của hành động lên môi trường",
+        "B. Vì cảm biến của Agent luôn bị hỏng trong môi trường thực tế",
+        "C. Vì hành động đúng đắn phụ thuộc vào đích đến hoặc mục tiêu (Goals) mà Agent muốn đạt được",
+        "D. Vì quy tắc điều kiện - hành động tốn quá nhiều dung lượng bộ nhớ"
+      ],
+      "correct_answer": "C",
+      "explanation": "Ví dụ tại một ngã tư, việc biết vị trí hiện tại chưa đủ để quyết định rẽ trái hay phải nếu Agent không biết điểm đến (Goal) của mình là ở đâu.",
+      "option_explanations": {
+        "A": "Goal-based Agent vẫn sử dụng mô hình tác động của hành động ('What my actions do') để dự đoán tương lai.",
+        "B": "Vấn đề nằm ở sự thiếu thông tin về đích đến, không phải do hỏng cảm biến.",
+        "C": "Ví dụ tại một ngã tư, việc biết vị trí hiện tại chưa đủ để quyết định rẽ trái hay phải nếu Agent không biết điểm đến (Goal) của mình là ở đâu.",
+        "D": "Hạn chế chính của quy tắc phản xạ là tính cứng nhắc theo từng tình huống thay vì hướng tới mục tiêu."
+      }
+    },
+    {
+      "id": 14,
+      "topic": "Goal-based Agent",
+      "question": "Goal-based Agent lựa chọn chuỗi hành động để đạt được mục tiêu thông qua kỹ thuật cốt lõi nào?",
+      "options": [
+        "A. Tính toán điểm hữu ích kỳ vọng cho từng trạng thái",
+        "B. Thử và sai ngẫu nhiên thông qua bộ sinh vấn đề",
+        "C. Chỉ đối chiếu bảng tra cứu điều kiện - hành động có sẵn",
+        "D. Tìm kiếm và lập kế hoạch (Searching and planning)"
+      ],
+      "correct_answer": "D",
+      "explanation": "Goal-based Agent sử dụng các thuật toán tìm kiếm (searching) và lập kế hoạch (planning) để tìm ra chuỗi hành động đưa từ trạng thái hiện tại tới mục tiêu.",
+      "option_explanations": {
+        "A": "Tính điểm hữu ích (utility) là bước nâng cấp ở Utility-based Agent.",
+        "B": "Thử nghiệm khám phá thuộc về Problem Generator trong Learning Agent.",
+        "C": "Đối chiếu bảng tra cứu là cách làm của Reflex Agent, không phải Goal-based Agent.",
+        "D": "Goal-based Agent sử dụng các thuật toán tìm kiếm (searching) và lập kế hoạch (planning) để tìm ra chuỗi hành động đưa từ trạng thái hiện tại tới mục tiêu."
+      }
+    },
+    {
+      "id": 15,
+      "topic": "Goal-based Agent",
+      "question": "Trong sơ đồ Goal-based Agent, câu hỏi trung gian nào được đặt ra trước khi đối chiếu với 'Goals' để chọn hành động?",
+      "options": [
+        "A. 'Thế giới sẽ như thế nào nếu tôi thực hiện hành động A?' (What it will be like if I do action A)",
+        "B. 'Tôi sẽ nhận được bao nhiêu điểm thưởng nếu làm hành động A?'",
+        "C. 'Tiêu chuẩn hiệu năng hiện tại của hệ thống là gì?'",
+        "D. 'Quy tắc điều kiện - hành động nào khớp với hiện tại?'"
+      ],
+      "correct_answer": "A",
+      "explanation": "Goal-based Agent mô phỏng trước kết quả của hành động ('What it will be like if I do action A') rồi đối chiếu với Goals xem có đạt mục tiêu hay không.",
+      "option_explanations": {
+        "A": "Goal-based Agent mô phỏng trước kết quả của hành động ('What it will be like if I do action A') rồi đối chiếu với Goals xem có đạt mục tiêu hay không.",
+        "B": "Việc lượng hóa điểm hài lòng/hữu ích thuộc về Utility-based Agent.",
+        "C": "Performance Standard nằm trong sơ đồ của Learning Agent.",
+        "D": "Goal-based Agent thay thế khối Condition-action rules bằng khối đánh giá kết quả dự đoán theo Goals."
+      }
+    },
+    {
+      "id": 16,
+      "topic": "Goal-based Agent",
+      "question": "Trong ví dụ Xe tự hành (Self Driving Car) dưới góc độ Goal-based Agent, các thành phần Percept (cảm nhận) và Actions (hành động) nào được liệt kê trong bài giảng?",
+      "options": [
+        "A. Percept: bàn cờ; Actions: ăn quân, chiếu tướng",
+        "B. Percept: camera, GPS, speedometer, sonar; Actions: steer, accelerate, brake",
+        "C. Percept: mã bưu chính; Actions: gắp thư, bỏ vào túi",
+        "D. Percept: bản đồ phòng; Actions: hút bụi, quay đầu"
+      ],
+      "correct_answer": "B",
+      "explanation": "Slide 20 liệt kê chính xác các cảm nhận gồm camera, GPS, đồng hồ tốc độ (speedometer), sonar và các hành động gồm bẻ lái (steer), tăng tốc (accelerate), phanh (brake).",
+      "option_explanations": {
+        "A": "Đây là ngữ cảnh của chương trình chơi cờ ở cuối bài.",
+        "B": "Slide 20 liệt kê chính xác các cảm nhận gồm camera, GPS, đồng hồ tốc độ (speedometer), sonar và các hành động gồm bẻ lái (steer), tăng tốc (accelerate), phanh (brake).",
+        "C": "Đây là thông số của robot phân loại thư.",
+        "D": "Đây là thông số của robot hút bụi."
+      }
+    },
+    {
+      "id": 17,
+      "topic": "Goal-based Agent",
+      "question": "Mục tiêu (Goals) của xe tự hành (Self Driving Car) được xác định trong tài liệu là gì?",
+      "options": [
+        "A. Tiêu thụ ít nhiên liệu nhất bất kể thời gian di chuyển",
+        "B. Chỉ di chuyển trên đường cao tốc và tránh mọi khu dân cư",
+        "C. Luôn đi với tốc độ tối đa trên mọi tuyến đường",
+        "D. Chuyến đi an toàn, nhanh chóng và hợp pháp (safe, fast, legal trip)"
+      ],
+      "correct_answer": "D",
+      "explanation": "Slide 20 ghi rõ mục tiêu của xe tự hành là thực hiện chuyến đi an toàn, nhanh chóng và tuân thủ luật giao thông (safe, fast, legal trip).",
+      "option_explanations": {
+        "A": "Tài liệu không đặt tiêu chí tiết kiệm nhiên liệu làm mục tiêu chính trong ví dụ này.",
+        "B": "Đây không phải mục tiêu được nêu trong tài liệu.",
+        "C": "Đi tốc độ tối đa mọi lúc có thể vi phạm tính an toàn (safe) và hợp pháp (legal).",
+        "D": "Slide 20 ghi rõ mục tiêu của xe tự hành là thực hiện chuyến đi an toàn, nhanh chóng và tuân thủ luật giao thông (safe, fast, legal trip)."
+      }
+    },
+    {
+      "id": 18,
+      "topic": "Utility-based Agent",
+      "question": "Khái niệm 'Utility' trong Utility-based Agent được định nghĩa ngắn gọn là gì?",
+      "options": [
+        "A. Tập hợp các quy tắc điều kiện - hành động",
+        "B. Cảm biến đo lường tốc độ di chuyển",
+        "C. Thước đo mức độ tốt/hữu ích (measure of goodness)",
+        "D. Bộ nhớ lưu trữ lịch sử trạng thái"
+      ],
+      "correct_answer": "C",
+      "explanation": "Slide 21 định nghĩa ngắn gọn: 'Utility: measure of goodness' — dùng một hàm số để lượng hóa mức độ hài lòng hoặc tối ưu của một trạng thái.",
+      "option_explanations": {
+        "A": "Đây là cơ chế của Reflex Agent.",
+        "B": "Đây là speedometer trong ví dụ xe tự hành.",
+        "C": "Slide 21 định nghĩa ngắn gọn: 'Utility: measure of goodness' — dùng một hàm số để lượng hóa mức độ hài lòng hoặc tối ưu của một trạng thái.",
+        "D": "Đây là vai trò của internal memory trong Model-based Agent."
+      }
+    },
+    {
+      "id": 19,
+      "topic": "Utility-based Agent",
+      "question": "Công thức khái niệm nào mô tả đúng nhất mối quan hệ của Utility-based Agent so với Goal-based Agent?",
+      "options": [
+        "A. Utility-based agent = Learning agent + quy tắc điều kiện - hành động",
+        "B. Utility-based agent = Goal-based agent - khả năng lập kế hoạch",
+        "C. Utility-based agent = Simple reflex agent + bộ nhớ nội tại",
+        "D. Utility-based agent = Goal-based agent + tối ưu hóa độ hữu ích trên nhiều mục tiêu (optimise utility over range of goals)"
+      ],
+      "correct_answer": "D",
+      "explanation": "Slide 21 viết nguyên văn: 'Utility-based agent = Goal-based agent + optimise utility over range of goals'.",
+      "option_explanations": {
+        "A": "Công thức này không phản ánh đúng cấu trúc phân cấp trong tài liệu.",
+        "B": "Utility-based agent kế thừa toàn bộ khả năng của Goal-based agent chứ không loại bỏ việc lập kế hoạch.",
+        "C": "Simple reflex agent cộng thêm bộ nhớ nội tại sẽ tạo thành Model-based reflex agent.",
+        "D": "Slide 21 viết nguyên văn: 'Utility-based agent = Goal-based agent + optimise utility over range of goals'."
+      }
+    },
+    {
+      "id": 20,
+      "topic": "Utility-based Agent",
+      "question": "Khi nào một hệ thống AI cần nâng cấp từ Goal-based Agent lên Utility-based Agent?",
+      "options": [
+        "A. Khi có nhiều phương án cùng đạt được mục tiêu nhưng cần chọn phương án tối ưu nhất (nhanh hơn, an toàn hơn, tiết kiệm hơn)",
+        "B. Khi môi trường hoàn toàn quan sát được và chỉ có 1 quy tắc duy nhất",
+        "C. Khi hệ thống không có bất kỳ mục tiêu cụ thể nào cần đạt tới",
+        "D. Khi Agent không thể dự đoán tác động của hành động lên môi trường"
+      ],
+      "correct_answer": "A",
+      "explanation": "Goal-based chỉ phân biệt nhị phân giữa đạt mục tiêu và không đạt mục tiêu; Utility-based giúp so sánh mức độ 'tốt' để chọn phương án tối ưu nhất.",
+      "option_explanations": {
+        "A": "Goal-based chỉ phân biệt nhị phân giữa đạt mục tiêu và không đạt mục tiêu; Utility-based giúp so sánh mức độ 'tốt' để chọn phương án tối ưu nhất.",
+        "B": "Trường hợp đơn giản này chỉ cần một Simple Reflex Agent là đủ.",
+        "C": "Utility-based Agent vẫn hướng tới các mục tiêu nhưng bổ sung tiêu chí tối ưu hóa.",
+        "D": "Utility-based Agent vẫn dựa trên mô hình dự đoán kết quả hành động."
+      }
+    },
+    {
+      "id": 21,
+      "topic": "Learning Agent & Thực tế",
+      "question": "Khả năng đặc trưng nhất của Learning Agent (Tác nhân học) là gì?",
+      "options": [
+        "A. Có thể học hỏi và cải thiện hiệu suất từ những kinh nghiệm trong quá khứ (learn from its past experiences)",
+        "B. Chỉ thực thi các quy tắc được lập trình cứng và không bao giờ thay đổi",
+        "C. Hoạt động mà không cần bất kỳ tiêu chuẩn đánh giá nào",
+        "D. Không bao giờ mắc sai lầm ngay từ lần hoạt động đầu tiên"
+      ],
+      "correct_answer": "A",
+      "explanation": "Slide 22 định nghĩa: 'A learning agent is the type of agent which can learn from its past experiences', giúp hệ thống thích nghi với môi trường chưa biết trước.",
+      "option_explanations": {
+        "A": "Slide 22 định nghĩa: 'A learning agent is the type of agent which can learn from its past experiences', giúp hệ thống thích nghi với môi trường chưa biết trước.",
+        "B": "Ngược lại, Learning Agent liên tục điều chỉnh thành phần thực thi thông qua quá trình học.",
+        "C": "Learning Agent cần Performance Standard để Critic biết hành động vừa rồi là tốt hay xấu.",
+        "D": "Learning Agent thường bắt đầu với tri thức ban đầu hạn chế và cải thiện dần qua quá trình trải nghiệm."
+      }
+    },
+    {
+      "id": 22,
+      "topic": "Learning Agent & Thực tế",
+      "question": "Kiến trúc của một Learning Agent bao gồm 4 thành phần chính nào?",
+      "options": [
+        "A. Learning element, Performance element, Critic và Problem Generator",
+        "B. Memory, CPU, Condition rules và Utility function",
+        "C. Input layer, Hidden layer, Output layer và Loss function",
+        "D. Sensors, Actuators, State và Goals"
+      ],
+      "correct_answer": "A",
+      "explanation": "Theo sơ đồ slide 22, Learning Agent gồm 4 khối chức năng: Critic, Learning element, Performance element và Problem Generator.",
+      "option_explanations": {
+        "A": "Theo sơ đồ slide 22, Learning Agent gồm 4 khối chức năng: Critic, Learning element, Performance element và Problem Generator.",
+        "B": "Đây là sự kết hợp lẫn lộn giữa phần cứng máy tính và các loại Agent khác.",
+        "C": "Đây là cấu trúc của mạng nơ-ron nhân tạo (Neural Network), không phải 4 khối của Learning Agent.",
+        "D": "Đây là các thành phần trong kiến trúc của Goal-based Agent."
+      }
+    },
+    {
+      "id": 23,
+      "topic": "Learning Agent & Thực tế",
+      "question": "Trong kiến trúc Learning Agent, thành phần nào chịu trách nhiệm trực tiếp lựa chọn hành động bên ngoài (tương đương toàn bộ Agent truyền thống)?",
+      "options": [
+        "A. Critic (Bộ đánh giá)",
+        "B. Performance Standard (Tiêu chuẩn hiệu năng)",
+        "C. Problem Generator (Bộ sinh vấn đề)",
+        "D. Performance element (Thành phần thực thi)"
+      ],
+      "correct_answer": "D",
+      "explanation": "Performance element nhận dữ liệu từ Sensors, xử lý và xuất lệnh điều khiển ra Effectors để tác động lên môi trường.",
+      "option_explanations": {
+        "A": "Critic chỉ đánh giá kết quả và gửi phản hồi cho Learning element, không trực tiếp điều khiển Effectors.",
+        "B": "Performance Standard là thước đo cố định đầu vào cho Critic.",
+        "C": "Problem Generator đề xuất các thử nghiệm cho Performance element thực hiện.",
+        "D": "Performance element nhận dữ liệu từ Sensors, xử lý và xuất lệnh điều khiển ra Effectors để tác động lên môi trường."
+      }
+    },
+    {
+      "id": 24,
+      "topic": "Learning Agent & Thực tế",
+      "question": "Vai trò của bộ phận 'Critic' trong Learning Agent là gì?",
+      "options": [
+        "A. Điều khiển trực tiếp các cơ cấu chấp hành (Effectors) tác động lên môi trường",
+        "B. Lưu trữ bản đồ không gian vật lý của môi trường",
+        "C. Đánh giá kết quả hành động của Agent dựa trên tiêu chuẩn hiệu năng (Performance Standard) và gửi phản hồi (feedback) cho Learning element",
+        "D. Đề xuất các hành động thử nghiệm mới để khám phá môi trường"
+      ],
+      "correct_answer": "C",
+      "explanation": "Critic đối chiếu nhận thức từ Sensors với Performance Standard để xác định Agent đang làm tốt hay kém, từ đó gửi feedback cho Learning element.",
+      "option_explanations": {
+        "A": "Đây là nhiệm vụ của Performance element.",
+        "B": "Critic làm nhiệm vụ phê bình/đánh giá hiệu suất chứ không lưu bản đồ.",
+        "C": "Critic đối chiếu nhận thức từ Sensors với Performance Standard để xác định Agent đang làm tốt hay kém, từ đó gửi feedback cho Learning element.",
+        "D": "Chức năng đề xuất thử nghiệm (experiments) thuộc về Problem Generator."
+      }
+    },
+    {
+      "id": 25,
+      "topic": "Learning Agent & Thực tế",
+      "question": "Bộ phận 'Problem Generator' trong Learning Agent có chức năng gì, và câu hỏi thảo luận ở cuối phần AI Agents đề cập đến hệ thống nổi tiếng nào?",
+      "options": [
+        "A. Đo lường mức độ hài lòng của người dùng; bài giảng đề cập đến robot hút bụi Roomba",
+        "B. Đề xuất các hành động thử nghiệm (experiments) để thu thập kinh nghiệm mới; bài giảng đề cập đến chương trình chơi cờ Deep Blue đánh bại Garry Kasparov năm 1997",
+        "C. Xóa bỏ các kiến thức cũ bị lỗi thời; bài giảng đề cập đến xe tự hành Tesla",
+        "D. Tạo ra các quy tắc điều kiện - hành động cố định; bài giảng đề cập đến robot phân loại thư"
+      ],
+      "correct_answer": "B",
+      "explanation": "Problem Generator gợi ý các hành động khám phá (experiments) để tránh bị kẹt ở giải pháp cục bộ; slide 23 đặt câu hỏi phân loại AI Agent cho chương trình chơi cờ Deep Blue.",
+      "option_explanations": {
+        "A": "Đo lường mức độ hài lòng là Utility, còn slide 23 là hình ảnh Garry Kasparov đấu với Deep Blue.",
+        "B": "Problem Generator gợi ý các hành động khám phá (experiments) để tránh bị kẹt ở giải pháp cục bộ; slide 23 đặt câu hỏi phân loại AI Agent cho chương trình chơi cờ Deep Blue.",
+        "C": "Problem Generator không xóa kiến thức và slide 23 minh họa trận đấu cờ vua năm 1997.",
+        "D": "Problem Generator tạo ra các thử nghiệm mới chứ không tạo quy tắc cố định."
+      }
+    }
+  ]
+}
